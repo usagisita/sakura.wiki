@@ -10,7 +10,7 @@ https://github.com/usagisita/sakura/tree/feature/colormarker
 * カラーマーカーの設定削除で右上から左下に線形選択するとx座標が反転してるバグの修正
 * 折り返し記号背景色修正
 
-*実行ファイル/インストーラの入手
+## 実行ファイル/インストーラの入手
 AppVeyor登録してあります。  
 https://ci.appveyor.com/project/usagisita/sakura/history  
 →こちらから各ビルド  
