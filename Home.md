@@ -1,10 +1,12 @@
-サクラエディタ
-https://sakura-editor.github.io/  
-https://github.com/sakura-editor/sakura
+サクラエディタ  
+→ https://sakura-editor.github.io/  
+→ https://github.com/sakura-editor/sakura
 
 # カラーマーカー feature/colormarker
 https://github.com/usagisita/sakura/tree/feature/colormarker  
 * 第一目標：元パッチの状態でとりあえず動作する。バグは直す。変なコードはなるべくいじらない
+* 中間目標1：(消極的)足りないだろう部分の機能実装
+* 中間目標2：(消極的)コードの整理、重複コードの統合など
 * 最終目標：(消極的)パッチの本家マージ
 
 カラーマーカー実装 original by Moca
@@ -27,3 +29,11 @@ https://ci.appveyor.com/project/usagisita/sakura/history
 ## 注意事項
 本家に追随するために、定期的にrebaseする可能性があります。  
 リベースするとさらにforkして修正した場合には、元コミットが変更になり修正が難しくなります。
+
+## さらに必要そうな機能
+* 印刷対応。印刷での背景色対応。場合によっては行背景対応。ON/OFFするオプションの追加
+* HTML出力対応。ON/OFFするマクロオプションの追加または別コマンドなどの処置が必要
+* 行内を編集するとマーカーの位置がデータとずれるものを修正する機能
+* マーカー情報をタグデータで挿入できるInsText, Outputなどの実装
+* カラーマーカー全体をON/OFFするファイル単位またはグローバルなオプションの追加
+* 必要ならカラーマーカーの自動読み込み、自動保存機能
