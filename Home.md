@@ -1,8 +1,11 @@
 サクラエディタ
-https://sakura-editor.github.io/
+https://sakura-editor.github.io/  
+https://github.com/sakura-editor/sakura
 
 # カラーマーカー feature/colormarker
-https://github.com/usagisita/sakura/tree/feature/colormarker
+https://github.com/usagisita/sakura/tree/feature/colormarker  
+* 第一目標：元パッチの状態でとりあえず動作する。バグは直す。変なコードはなるべくいじらない
+* 最終目標：(消極的)パッチの本家マージ
 
 カラーマーカー実装 original by Moca
 * 最新master版へのマージのための各種修正
@@ -11,6 +14,7 @@ https://github.com/usagisita/sakura/tree/feature/colormarker
 * カラーマーカーの設定削除で右上から左下に線形選択するとx座標が反転してるバグの修正
 * 折り返し記号背景色修正
 * minGWのlParam != NULLで警告が出るのを修正
+* 英語リソースでPsesetになってるのをPresetに修正
 
 ## 実行ファイル/インストーラの入手
 AppVeyor登録してあります。  
